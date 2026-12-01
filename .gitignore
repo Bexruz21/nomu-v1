@@ -1,0 +1,12 @@
+# Next.js experiment (not part of this version)
+nomu-next/
+nomu-next.zip
+
+# Archives
+*.zip
+
+# Local tooling
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db

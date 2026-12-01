@@ -1,0 +1,438 @@
+<!doctype html>
+<!-- Bu fayl src/template.html dan avtomatik yaratilgan. Tahrirlash uchun src/ papkasini o'zgartirib, "node build.mjs" ni ishga tushiring. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NOMU — Маркетинговое агентство | Маркетинг для вузов и застройщиков</title>
+  <meta name="description" content="Маркетинговое агентство NOMU — превращаем ваше имя в бренд. Гарантируем согласованный результат в сфере высшего образования и строительства: брендинг, таргет, SMM, лиды и продажи.">
+  <meta name="keywords" content="маркетинговое агентство, NOMU, брендинг, маркетинг для вузов, реклама университета, маркетинг для застройщиков, реклама недвижимости, SMM, таргет, Ташкент">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://example.com/ru/">
+  <link rel="alternate" hreflang="uz" href="https://example.com/">
+  <link rel="alternate" hreflang="ru" href="https://example.com/ru/">
+  <link rel="alternate" hreflang="en" href="https://example.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://example.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOMU">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="NOMU — превращаем ваше имя в бренд">
+  <meta property="og:description" content="Маркетинговое агентство с гарантией согласованного результата в сфере высшего образования и строительства.">
+  <meta property="og:url" content="https://example.com/ru/">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NOMU — превращаем ваше имя в бренд">
+  <meta name="twitter:description" content="Маркетинговое агентство с гарантией согласованного результата в сфере высшего образования и строительства.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -80 477 468'%3E%3Crect x='-40' y='-80' width='477' height='468' fill='%23000'/%3E%3Cg fill='none' stroke='%230cf2a2' stroke-width='22'%3E%3Cpath d='M14 136V72a58 58 0 0 1 116 0v64'/%3E%3Cpath d='M209.5 14h116a57.5 57.5 0 0 1 0 115h-116a57.5 57.5 0 0 1 0-115z'/%3E%3Cpath d='M14 294v-65a58 58 0 0 1 116 0v65M130 229a58 58 0 0 1 116 0v65'/%3E%3Cpath d='M269 168v62a57 57 0 0 0 114 0v-62'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "NOMU",
+    "alternateName": "Маркетинговое агентство NOMU",
+    "description": "Маркетинговое агентство. Гарантируем согласованный результат в сфере высшего образования и строительства.",
+    "slogan": "Превращаем ваше имя в бренд",
+    "url": "https://example.com/ru/",
+    "logo": "https://example.com/logo.png",
+    "image": "https://example.com/og-image.jpg",
+    "telephone": "+998900000000",
+    "areaServed": "UZ",
+    "inLanguage": "ru",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ташкент", "addressCountry": "UZ" },
+    "sameAs": ["https://www.instagram.com/nomu_agency/", "https://t.me/BexaMuminov"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ru",
+    "mainEntity": [
+      { "@type": "Question", "name": "Как даётся гарантия результата?", "acceptedAnswer": { "@type": "Answer", "text": "До начала работы мы вместе согласуем показатели результата (количество лидов, заявок, продаж) и прописываем их в договоре." } },
+      { "@type": "Question", "name": "С какими отраслями вы работаете?", "acceptedAnswer": { "@type": "Answer", "text": "Наши основные направления — высшие учебные заведения и строительные компании." } },
+      { "@type": "Question", "name": "Когда будет первый результат?", "acceptedAnswer": { "@type": "Answer", "text": "Срок зависит от проекта. Точный план и сроки определяются на этапе стратегии." } },
+      { "@type": "Question", "name": "Консультация платная?", "acceptedAnswer": { "@type": "Answer", "text": "Нет, первая консультация бесплатная. На ней мы разберём вашу ситуацию и покажем возможности." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Logo and icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="nomu-logo" viewBox="-7 -7 411 322">
+      <g fill="none" stroke="currentColor" stroke-width="14">
+        <path d="M14 136 V72 A58 58 0 0 1 130 72 V136"/>
+        <path d="M209.5 14 H325.5 A57.5 57.5 0 0 1 325.5 129 H209.5 A57.5 57.5 0 0 1 209.5 14 Z"/>
+        <path d="M14 294 V229 A58 58 0 0 1 130 229 V294 M130 229 A58 58 0 0 1 246 229 V294"/>
+        <path d="M269 168 V230 A57 57 0 0 0 383 230 V168"/>
+      </g>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+    <!-- viewBox is fitted to the plane's own bounds so it sits optically centred -->
+    <symbol id="i-telegram" viewBox="1.6 2.2 21.6 21.6"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M21.2 4.6 3.1 11.6c-.7.3-.7 1.3 0 1.5l4.5 1.5 1.7 5.4c.2.6 1 .8 1.5.3l2.5-2.4 4.7 3.5c.6.4 1.4.1 1.5-.6L22.5 5.7c.2-.8-.6-1.4-1.3-1.1Z"/><path d="m7.6 14.6 9.6-6.3-7.7 7.8"/></g></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M7.5 3h-3A1.5 1.5 0 0 0 3 4.6C3.3 13.4 10.6 20.7 19.4 21a1.5 1.5 0 0 0 1.6-1.5v-3l-4.2-1.8-2.1 2.1a12 12 0 0 1-6.5-6.5l2.1-2.1Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6Z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></g></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="m5 15 4.5-4.5 3.5 3 6-6.5"/><path d="M15 7h4v4"/></g></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Перейти к основному содержанию</a>
+
+  <header class="nav-shell" id="top">
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#top" class="nav__logo" aria-label="NOMU — главная">
+        <svg class="nav__mark" aria-hidden="true"><use href="#nomu-logo"/></svg>
+        <span class="nav__name">NOMU</span>
+      </a>
+      <div class="nav__links" id="nav-links">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="#mijozlar">Клиенты</a>
+        <a href="#yonalishlar">Направления</a>
+        <a href="#xizmatlar">Услуги</a>
+        <a href="#kafolat">Гарантия</a>
+        <a href="#jarayon">Процесс</a>
+      </div>
+      <div class="lang" id="lang">
+        <button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Выбор языка">
+          <svg class="lang__globe" aria-hidden="true"><use href="#i-globe"/></svg>
+          <span class="lang__cur">RU</span>
+          <svg class="lang__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </button>
+        <ul class="lang__menu" id="lang-menu">
+          <li><a href="../" hreflang="uz" lang="uz" ><span class="lang__code">UZ</span>O'zbekcha<svg class="lang__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+          <li><a href="../ru/" hreflang="ru" lang="ru" aria-current="page" class="is-current"><span class="lang__code">RU</span>Русский<svg class="lang__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+          <li><a href="../en/" hreflang="en" lang="en" ><span class="lang__code">EN</span>English<svg class="lang__check" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        </ul>
+      </div>
+      <a href="#aloqa" class="btn btn--mint btn--sm nav__cta magnetic">Связаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" data-open-label="Открыть меню" data-close-label="Закрыть меню" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <ul class="menu__list">
+      <li><a href="#mijozlar">Клиенты</a></li>
+      <li><a href="#yonalishlar">Направления</a></li>
+      <li><a href="#xizmatlar">Услуги</a></li>
+      <li><a href="#kafolat">Гарантия</a></li>
+      <li><a href="#jarayon">Процесс</a></li>
+      <li><a href="#aloqa">Связаться</a></li>
+    </ul>
+    <div class="menu__foot">
+      <a class="social" href="https://www.instagram.com/nomu_agency/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="social" href="https://t.me/BexaMuminov" target="_blank" rel="noopener" aria-label="Telegram"><svg aria-hidden="true"><use href="#i-telegram"/></svg></a>
+      <a class="social" href="tel:+998900000000" aria-label="Телефон"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="tag"><span class="tag__dot"></span>Маркетинговое агентство</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="w"><span>Превращаем</span></span>
+            <span class="w"><span class="mint">ваше имя</span></span>
+            <span class="w"><span>в бренд</span></span>
+          </h1>
+          <p class="hero__lead">Гарантируем согласованный результат в сфере высшего образования и строительства.</p>
+          <div class="hero__actions">
+            <a href="#aloqa" class="btn btn--mint magnetic">Бесплатная консультация<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#xizmatlar" class="btn btn--line magnetic">Услуги</a>
+          </div>
+        </div>
+        <div class="hero__stage">
+          <canvas id="hero-canvas" aria-hidden="true"></canvas>
+          <svg class="hero__fallback" aria-hidden="true"><use href="#nomu-logo"/></svg>
+        </div>
+      </div>
+      <div class="wrap hero__bottom">
+        <ul class="hero__facts">
+          <li><svg class="fact__i" aria-hidden="true"><use href="#i-target"/></svg><span><span class="mono">Направления</span>Вузы · Строительство</span></li>
+          <li><svg class="fact__i" aria-hidden="true"><use href="#i-shield"/></svg><span><span class="mono">Гарантия</span>Результат в договоре</span></li>
+          <li><svg class="fact__i" aria-hidden="true"><use href="#i-chart"/></svg><span><span class="mono">Отчёт</span>Каждую неделю</span></li>
+        </ul>
+        <a href="#mijozlar" class="scroll-cue" aria-label="Вниз">
+          <svg viewBox="0 0 24 40" aria-hidden="true"><path d="M12 4 V30 M4 22 A8 8 0 0 0 20 22" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- MIJOZLAR -->
+    <!-- TODO: har bir .client ichiga mijoz logotipini (<img src="clients/....svg" alt="Mijoz nomi">) qo'ying -->
+    <section class="clients" id="mijozlar" aria-labelledby="cl-title">
+      <div class="wrap clients__head">
+        <h2 id="cl-title" class="clients__title">Наши клиенты</h2>
+        <p class="muted">Университеты, институты и строительные компании</p>
+      </div>
+      <div class="marquee" aria-label="Логотипы клиентов">
+        <ul class="marquee__track">
+          <li class="client client--empty">Логотип клиента</li>
+          <li class="client client--empty">Логотип клиента</li>
+          <li class="client client--empty">Логотип клиента</li>
+          <li class="client client--empty">Логотип клиента</li>
+          <li class="client client--empty">Логотип клиента</li>
+          <li class="client client--empty">Логотип клиента</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- YO'NALISHLAR -->
+    <section class="section" id="yonalishlar" aria-labelledby="dir-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <p class="tag"><span class="tag__dot"></span>Направления</p>
+          <h2 id="dir-title" class="head__title">Две отрасли. Мы знаем их изнутри.</h2>
+          <p class="head__lead">Аудитория, цикл продаж и конкуренция у университета и застройщика не похожи на другие сферы. Поэтому мы специализируемся именно на них.</p>
+        </header>
+
+        <div class="dirs">
+          <article class="dir reveal">
+            <svg class="dir__art draw" viewBox="0 0 400 230" aria-hidden="true">
+              <path pathLength="1" d="M80 66 H320 A26 26 0 0 1 320 118 H80 A26 26 0 0 1 80 66 Z"/>
+              <path pathLength="1" d="M66 206 V164 A22 22 0 0 1 110 164 V206"/>
+              <path pathLength="1" d="M134 206 V164 A22 22 0 0 1 178 164 V206"/>
+              <path pathLength="1" d="M222 206 V164 A22 22 0 0 1 266 164 V206"/>
+              <path pathLength="1" d="M290 206 V164 A22 22 0 0 1 334 164 V206"/>
+              <path pathLength="1" d="M182 34 A18 18 0 0 1 218 34"/>
+              <path pathLength="1" d="M20 214 H380"/>
+            </svg>
+            <div class="dir__body">
+              <h3>Высшее образование</h3>
+              <p>Приёмная кампания и сильный образовательный бренд для университетов и институтов.</p>
+              <dl class="kv">
+                <div><dt class="mono">Аудитория</dt><dd>Абитуриенты и их родители</dd></div>
+                <div><dt class="mono">Результат</dt><dd>Количество и качество заявок</dd></div>
+              </dl>
+              <ul class="chips-list">
+                <li>Приёмная кампания</li><li>Бренд университета</li><li>День открытых дверей</li><li>Обработка обращений</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="dir reveal">
+            <svg class="dir__art draw" viewBox="0 0 400 230" aria-hidden="true">
+              <path pathLength="1" d="M60 214 V120 A24 24 0 0 1 108 120 V214"/>
+              <path pathLength="1" d="M124 214 V70 A30 30 0 0 1 184 70 V214"/>
+              <path pathLength="1" d="M200 214 V140 A22 22 0 0 1 244 140 V214"/>
+              <path pathLength="1" d="M300 214 V30 H350 M300 46 H262"/>
+              <path pathLength="1" d="M336 30 V70 A10 10 0 0 0 356 70"/>
+              <path pathLength="1" d="M20 214 H380"/>
+            </svg>
+            <div class="dir__body">
+              <h3>Строительство</h3>
+              <p>Продажа квартир, целевые покупатели и надёжный бренд для девелоперов.</p>
+              <dl class="kv">
+                <div><dt class="mono">Аудитория</dt><dd>Покупатели и инвесторы</dd></div>
+                <div><dt class="mono">Результат</dt><dd>Лид, встреча, договор</dd></div>
+              </dl>
+              <ul class="chips-list">
+                <li>Лидогенерация</li><li>Брендинг ЖК</li><li>3D-визуализация</li><li>Система продаж</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- XIZMATLAR -->
+    <section class="section" id="xizmatlar" aria-labelledby="srv-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <p class="tag"><span class="tag__dot"></span>Услуги</p>
+          <h2 id="srv-title" class="head__title">Одна команда от бренда до продаж</h2>
+          <p class="head__lead">Не нужно управлять несколькими подрядчиками. Вся цепочка у нас.</p>
+        </header>
+
+        <div class="services">
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M8 40 V24 A10 10 0 0 1 28 24 V40"/><path pathLength="1" d="M34 14 H40 A10 10 0 0 1 40 34 H34 A10 10 0 0 1 34 14 Z"/></svg>
+            <h3>Брендинг</h3><p>Название, логотип, фирменный стиль и платформа бренда.</p><span class="svc__out mono">→ Брендбук</span>
+          </article>
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M28 8 A20 20 0 1 1 27.9 8"/><path pathLength="1" d="M28 18 A10 10 0 1 1 27.9 18"/><path pathLength="1" d="M28 28 L46 10"/></svg>
+            <h3>Стратегия</h3><p>Анализ рынка и конкурентов, портрет аудитории, KPI и бюджет.</p><span class="svc__out mono">→ Маркетинговый план</span>
+          </article>
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M8 46 V30 A20 20 0 0 1 48 30 V46"/><path pathLength="1" d="M18 46 V32 A10 10 0 0 1 38 32 V46"/><path pathLength="1" d="M28 4 V18"/></svg>
+            <h3>Таргетированная реклама</h3><p>Реклама на нужную аудиторию в Instagram, Facebook, Telegram и Google.</p><span class="svc__out mono">→ Лиды</span>
+          </article>
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M10 10 V30 A18 18 0 0 0 46 30 V10"/><path pathLength="1" d="M22 22 H34"/></svg>
+            <h3>SMM и контент</h3><p>Соцсети, контент-план, дизайн и reels.</p><span class="svc__out mono">→ Аудитория</span>
+          </article>
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M16 10 H40 A8 8 0 0 1 48 18 V38 A8 8 0 0 1 40 46 H16 A8 8 0 0 1 8 38 V18 A8 8 0 0 1 16 10 Z"/><path pathLength="1" d="M8 20 H48"/><path pathLength="1" d="M18 30 H32"/></svg>
+            <h3>Сайты и SEO</h3><p>Сайты, которые приводят заявки, и высокие позиции в поиске.</p><span class="svc__out mono">→ Заявки</span>
+          </article>
+          <article class="svc reveal">
+            <svg class="svc__icon" viewBox="0 0 56 56" aria-hidden="true"><path pathLength="1" d="M18 8 H38 A18 18 0 0 1 38 44 H18 A18 18 0 0 1 18 8 Z"/><path pathLength="1" d="M24 18 V34 L36 26 Z"/></svg>
+            <h3>Видео и 3D</h3><p>Рекламные ролики, съёмка кампуса и объектов, 3D-визуализация.</p><span class="svc__out mono">→ Контент</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KAFOLAT -->
+    <section class="section" id="kafolat" aria-labelledby="g-title">
+      <div class="wrap guarantee">
+        <div class="pill-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 520 260" class="pill-art__svg">
+            <path class="pill-art__track" d="M130 20 H390 A110 110 0 0 1 390 240 H130 A110 110 0 0 1 130 20 Z"/>
+            <path class="pill-art__dash" d="M130 44 H390 A86 86 0 0 1 390 216 H130 A86 86 0 0 1 130 44 Z"/>
+            <circle class="pill-art__glow" r="18"><animateMotion dur="7s" repeatCount="indefinite" path="M130 20 H390 A110 110 0 0 1 390 240 H130 A110 110 0 0 1 130 20 Z"/></circle>
+            <circle class="pill-art__dot" r="7"><animateMotion dur="7s" repeatCount="indefinite" path="M130 20 H390 A110 110 0 0 1 390 240 H130 A110 110 0 0 1 130 20 Z"/></circle>
+            <circle class="pill-art__dot pill-art__dot--2" r="4"><animateMotion dur="11s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M130 44 H390 A86 86 0 0 1 390 216 H130 A86 86 0 0 1 130 44 Z"/></circle>
+          </svg>
+          <p class="pill-art__text"><span class="mono">Гарантия</span>Результат в договоре</p>
+        </div>
+        <div class="guarantee__text">
+          <header class="head reveal">
+            <p class="tag"><span class="tag__dot"></span>Гарантия</p>
+            <h2 id="g-title" class="head__title">Согласованный результат прописывается в договоре</h2>
+            <p class="head__lead">До начала работы мы вместе определяем показатели результата и отвечаем за них.</p>
+          </header>
+          <dl class="terms reveal">
+            <div><dt><svg class="i i--mint" aria-hidden="true"><use href="#i-target"/></svg>Точный показатель</dt><dd>Количество лидов, заявок или продаж согласуется в цифрах.</dd></div>
+            <div><dt><svg class="i i--mint" aria-hidden="true"><use href="#i-chart"/></svg>Прозрачный отчёт</dt><dd>Каждую неделю: сколько потрачено и что получено.</dd></div>
+            <div><dt><svg class="i i--mint" aria-hidden="true"><use href="#i-shield"/></svg>Ответственность</dt><dd>Если результата нет, отвечаем по условиям договора.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- JARAYON -->
+    <section class="section" id="jarayon" aria-labelledby="p-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <p class="tag"><span class="tag__dot"></span>Процесс</p>
+          <h2 id="p-title" class="head__title">Четыре этапа</h2>
+        </header>
+        <ol class="steps" id="steps">
+          <li class="steps__track" aria-hidden="true"><span class="steps__fill"></span></li>
+          <li class="step reveal"><span class="step__n mono">01</span><h3>Знакомство и аудит</h3><p>Изучаем ваш бизнес, цели и текущий маркетинг.</p></li>
+          <li class="step reveal"><span class="step__n mono">02</span><h3>Стратегия и KPI</h3><p>Согласуем план, бюджет и гарантированный результат и заключаем договор.</p></li>
+          <li class="step reveal"><span class="step__n mono">03</span><h3>Запуск</h3><p>Запускаем бренд, контент и рекламные кампании.</p></li>
+          <li class="step reveal"><span class="step__n mono">04</span><h3>Результат и рост</h3><p>Каждую неделю отчитываемся и улучшаем кампании.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="savollar" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <header class="head reveal">
+          <p class="tag"><span class="tag__dot"></span>Вопросы</p>
+          <h2 id="faq-title" class="head__title">Частые вопросы</h2>
+        </header>
+        <div class="faq reveal">
+          <details><summary>Как даётся гарантия результата?</summary><p>До начала работы мы вместе согласуем показатели результата (количество лидов, заявок, продаж) и прописываем их в договоре.</p></details>
+          <details><summary>С какими отраслями вы работаете?</summary><p>Наши основные направления — высшие учебные заведения и строительные компании.</p></details>
+          <details><summary>Когда будет первый результат?</summary><p>Срок зависит от проекта. Точный план и сроки определяются на этапе стратегии.</p></details>
+          <details><summary>Консультация платная?</summary><p>Нет, первая консультация бесплатная. На ней мы разберём вашу ситуацию и покажем возможности.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALOQA -->
+    <section class="contact" id="aloqa" aria-labelledby="c-title">
+      <svg class="contact__bg draw" viewBox="-7 -7 411 322" aria-hidden="true">
+        <path pathLength="1" d="M14 136 V72 A58 58 0 0 1 130 72 V136"/>
+        <path pathLength="1" d="M209.5 14 H325.5 A57.5 57.5 0 0 1 325.5 129 H209.5 A57.5 57.5 0 0 1 209.5 14 Z"/>
+        <path pathLength="1" d="M14 294 V229 A58 58 0 0 1 130 229 V294 M130 229 A58 58 0 0 1 246 229 V294"/>
+        <path pathLength="1" d="M269 168 V230 A57 57 0 0 0 383 230 V168"/>
+      </svg>
+      <div class="wrap contact__inner">
+        <div class="contact__text reveal">
+          <p class="tag"><span class="tag__dot"></span>Контакты</p>
+          <h2 id="c-title" class="contact__title">Построим ваш бренд <span class="mint">вместе</span> </h2>
+          <p class="head__lead">Оставьте заявку. Свяжемся в течение 1 рабочего дня и проведём бесплатную консультацию.</p>
+          <ul class="contact__list">
+            <li><a href="tel:+998900000000"><span class="ci"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><span class="mono">Телефон</span>+998 90 000 00 00</span></a></li>
+            <li><a href="https://t.me/BexaMuminov" target="_blank" rel="noopener"><span class="ci"><svg aria-hidden="true"><use href="#i-telegram"/></svg></span><span><span class="mono">Telegram</span>@BexaMuminov</span></a></li>
+            <li><a href="https://www.instagram.com/nomu_agency/" target="_blank" rel="noopener"><span class="ci"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span><span><span class="mono">Instagram</span>@nomu_agency</span></a></li>
+            <li><span class="ci"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><span class="mono">Адрес</span>Ташкент, Узбекистан</span></li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="lead-form" novalidate data-msg-ok="Заявка принята. Скоро свяжемся с вами." data-msg-err="Проверьте имя и номер телефона: в номере должно быть не меньше 9 цифр.">
+          <div class="field">
+            <label for="f-name">Ваше имя</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Имя Фамилия">
+          </div>
+          <div class="field">
+            <label for="f-phone">Номер телефона</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+998 __ ___ __ __">
+          </div>
+          <fieldset class="field">
+            <legend>Ваша сфера</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" id="f-s1" name="sphere" value="edu" checked><span>Высшее образование</span></label>
+              <label class="chip"><input type="radio" id="f-s2" name="sphere" value="construction"><span>Строительство</span></label>
+              <label class="chip"><input type="radio" id="f-s3" name="sphere" value="other"><span>Другое</span></label>
+            </div>
+          </fieldset>
+          <button type="submit" class="btn btn--mint btn--block">Оставить заявку<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form__note"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Ответим в течение 1 рабочего дня</p>
+          <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__top">
+        <a href="#top" class="footer__brand" aria-label="NOMU — главная">
+          <svg class="footer__logo" aria-hidden="true"><use href="#nomu-logo"/></svg>
+          <span>Превращаем ваше имя в бренд.</span>
+        </a>
+        <div class="footer__social">
+          <a class="social" href="https://www.instagram.com/nomu_agency/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+          <a class="social" href="https://t.me/BexaMuminov" target="_blank" rel="noopener" aria-label="Telegram"><svg aria-hidden="true"><use href="#i-telegram"/></svg></a>
+          <a class="social" href="tel:+998900000000" aria-label="Телефон"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <nav class="footer__nav" aria-label="Нижнее меню">
+          <a href="#mijozlar">Клиенты</a><a href="#xizmatlar">Услуги</a><a href="#kafolat">Гарантия</a><a href="#aloqa">Связаться</a>
+        </nav>
+        <p class="mono">© <span id="year">2026</span> NOMU</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="tg-float" href="https://t.me/BexaMuminov" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+    <svg aria-hidden="true"><use href="#i-telegram"/></svg>
+  </a>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="../main.js"></script>
+</body>
+</html>
